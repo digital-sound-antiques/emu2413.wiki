@@ -1,7 +1,6 @@
 *: verified on real chip
 
 # 1:VIOLIN
-
 |OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |MOD| 0 | 1 | 1 | 0 | 1 | 0 |30 |7  |15*| 0 | 0 | 0 | 0 |
