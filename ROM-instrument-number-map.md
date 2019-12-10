@@ -1,5 +1,3 @@
-# YM2413's ROM instrument number.
-
 Despite having only 15 ROM instrument, the mapping of the YM2413's ROM instrument to voice number (@n) and name is different among YM2413 register value, MSX-MUSIC and MGSDRV. Such kind of gap often makes us confused. So this section summarizes the mapping of YM2413 ROM instrument name and @voice on each applications.
 
 |YM2413 App. Manual|MSX-MUSIC|MGSDRV|
