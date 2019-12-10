@@ -1,1 +1,1 @@
-[移動しました](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument's-AR-is-15-or-not)
+[こちらに移動](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument's-AR-is-15-or-not)しました。
