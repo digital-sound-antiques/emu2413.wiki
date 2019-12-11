@@ -36,7 +36,13 @@ AR=15 is verified on real chip by [this method](https://github.com/digital-sound
 |MOD| 0 | 0 | 1 | 0 | 1 | 0 |22 | 5 |15 | 0 | 0 | 0 | 0 |
 |CAR| 0 | 0 | 1 | 0 | 2 | 0 | - | - | 7 | 1 | 1 | 8 | 0 |
 
-# 7: ORGAN
+# 7:TRUMPET
+|OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|MOD| 0 | 0 | 1 | 0 | 1 | 0 |28 | 7 | 8 | 2 | 1 | 1 | 0 |
+|CAR| 0 | 1 | 1 | 0 | 1 | 0 | - | - | 8 | 1 | 0 | 7 | 0 |
+
+# 8: ORGAN
 |OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |MOD| 0 | 0 | 1 | 0 | 3 | 0 |11 |6  |11 | 0 | 0 | 0 | 0 |
