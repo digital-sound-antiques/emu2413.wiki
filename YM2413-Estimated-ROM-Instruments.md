@@ -1,5 +1,4 @@
 - AR=15 is verified on real chip by [this method](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument-AR).
-- Release rate is still not verified for EG=1 instruments (will be verified soon).
 
 # In HEX format
 ```
