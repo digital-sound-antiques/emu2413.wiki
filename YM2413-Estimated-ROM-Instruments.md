@@ -18,6 +18,11 @@ AR=15 is verified on real chip by [this method](https://github.com/digital-sound
 |MOD| 0 | 0 | 0 | 1 | 3 | 2 |25 |0  |15 | 2 | 2 | 1 | 0 |
 |CAR| 0 | 0 | 0 | 0 | 1 | 0 | - | - |13 | 4 | 2 | 3 | 0 |
 
+# 4:FLUTE
+|OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|MOD| 0 | 0 | 1 | 0 | 1 | 0 | 6 | 7 |15 |13 | 9 | 0 | 0 |
+|CAR| 0 | 1 | 1 | 0 | 1 | 0 | - | - | 6 | 4 | 2 | 7 | 0 |
 
 # 7: ORGAN
 |OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
