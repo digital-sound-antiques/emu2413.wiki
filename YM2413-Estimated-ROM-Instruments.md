@@ -30,6 +30,12 @@ AR=15 is verified on real chip by [this method](https://github.com/digital-sound
 |MOD| 0 | 0 | 1 | 1 | 2 | 0 |30 | 6 |15 | 1 | 0 | 1 | 0 |
 |CAR| 0 | 0 | 1 | 0 | 1 | 0 | - | - | 7 | 6 | 2 | 8 | 0 |
 
+# 6:OBOE
+|OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|MOD| 0 | 0 | 1 | 0 | 1 | 0 |22 | 5 |15 | 0 | 0 | 0 | 0 |
+|CAR| 0 | 0 | 1 | 0 | 2 | 0 | - | - | 7 | 1 | 1 | 8 | 0 |
+
 # 7: ORGAN
 |OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
