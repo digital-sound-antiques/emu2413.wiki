@@ -48,6 +48,12 @@ AR=15 is verified on real chip by [this method](https://github.com/digital-sound
 |MOD| 0 | 0 | 1 | 0 | 3 | 0 |11 |6  |11 | 0 | 0 | 0 | 0 |
 |CAR| 0 | 0 | 1 | 0 | 1 | 0 | - | - | 7 | 0 | 0 | 7 | 1 |
 
+# 9:HORN
+|OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|MOD| 0 | 1 | 1 | 0 | 1 | 0 |27 |6  | 6 | 4 | 1 | 0 | 0 |
+|CAR| 0 | 1 | 1 | 0 | 1 | 0 | - | - | 6 | 5 | 1 | 7 | 0 |
+
 # 10:SYNTHESIZER
 |OP |AM |PM |EG |KR |ML |KL |TL |FB |AR |DR |SL |RR |WF |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
