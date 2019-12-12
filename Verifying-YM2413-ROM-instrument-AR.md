@@ -2,7 +2,7 @@
 It is possible to verify whether the carrier attack rate (AR) is 15 or not.
 - First, select user-defined voice and set its carrier AR to 0.
 - Key-on, then switch to the ROM instrument to be investegated without key-off.
-- If the target's AR is 15, the envelope state changed decay phase immediately with the current attenuation level (-48db). Thus, the envelope sound will not be produced. Otherwise, attack phase will start and we can see the normal envelope output.
+- If the target's AR is 15, the envelope state will change decay phase immediately with the current attenuation level (-48db). Thus, the envelope sound will not be produced. Otherwise, attack phase will start and we can see the normal envelope output.
 
 ## Result 
 |No.|Name|CAR AR=15?|
@@ -27,7 +27,7 @@ It is possible to verify whether the carrier attack rate (AR) is 15 or not.
 It is possible to verify whether the modulator attack rate (AR) is 15 or not.
 - First, select user-defined voice and set its modulator AR to 0.
 - Key-on, then switch to the ROM instrument to be investegated without key-off.
-- If the target's modulator AR is 15, the modulator envelope state changed decay phase immediately with the current attenuation level (-48db). Thus, there is no FM sound. i.e. pure sine (or half-sine, depends on WF=1 or not) wave will be produced. Otherwise, attack phase will start normally and FM sound will be produced.
+- If the target's modulator AR is 15, the modulator envelope state will change decay phase immediately with the current attenuation level (-48db). Thus, there is no FM sound. i.e. pure sine (or half-sine, depends on WF=1 or not) wave will be produced. Otherwise, attack phase will start normally and FM sound will be produced.
 
 ## Result
 |No.|Name|MOD AR=15?|
