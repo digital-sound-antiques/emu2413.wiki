@@ -1,5 +1,5 @@
 - These instruments have mainly been estimated by human eye and ear, with utilizing 192KHz/24bit audio recording from YM2413 real chip output. No oscilloscope is used.
-- Clarinet and rhythm instruments are from VRC7's internal patch.
+- Clarinet, Trumpet and rhythm instruments are from [VRC7's presets](https://siliconpr0n.org/archive/doku.php?id=vendor:yamaha:opl2#opll_vrc7_patch_format).
 - AR=15 or not is verified on real chip by [this method](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument-AR).
 
 # In HEX format
