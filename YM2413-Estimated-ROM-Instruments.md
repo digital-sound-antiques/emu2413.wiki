@@ -1,4 +1,5 @@
-- AR=15 is verified on real chip by [this method](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument-AR).
+- All instruments have mainly been estimated by human eye and ear, with utilizing 192KHz/24bit audio recording from YM2413 real chip output. No oscilloscope is used.
+- AR=15 or not is verified on real chip by [this method](https://github.com/digital-sound-antiques/emu2413/wiki/Verifying-YM2413-ROM-instrument-AR).
 
 # In HEX format
 ```
