@@ -1,5 +1,5 @@
 The former emu2413 v0.6x's sample rate conversion quality is very low.
-From v1.0.0, emu2413 employs a brand-new, [windowed-sinc sample rate converter](https://gist.github.com/okaxaki/a601c0e1310833182b9c271aaadd1353).
+From v1.0.0, emu2413 employs a brand-new, [windowed-sinc sample rate converter](https://gist.github.com/okaxaki/a601c0e1310833182b9c271aaadd1353). The following image compares how aliasing-noise improved between versions.
 
 ![](images/rate_conv.png)
 
