@@ -1,4 +1,4 @@
-# Inside emu1413
+# Inside emu2413
 - [New Sample Rate Converter](https://github.com/digital-sound-antiques/emu2413/wiki/Sample-Rate-Converter)
 
 # YM2413 information
