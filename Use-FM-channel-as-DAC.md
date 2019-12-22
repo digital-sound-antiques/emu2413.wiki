@@ -9,7 +9,7 @@ After phase generator is stopped, the output level of that channel can be fully 
 The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit D/A functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
 
 ## Setup
-First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the envelope state goes into decay or sustain phase immediately after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.
+First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the envelope immediately reaches maximum level after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.
 
 |REGISTER|VALUE||
 |-|-|-|
