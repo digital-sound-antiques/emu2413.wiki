@@ -1,12 +1,12 @@
-This document describes a small trick to use YM2413's FM channel as D/A converter. The trick may not be limited to YM2413, however the author have not confirmed on other YM families.
+This document describes a small trick to use YM2413's FM channel as D/A converter (DAC). The trick may not be limited to YM2413, however the author have not confirmed on other YM families.
 
 # Basic idea
 The cycle of phase generator can be stopped by writing 0 to f-number (fnum) register. So we can stop the phase increments when the channel reaches maximum ouptut level. In other words, we can sustain the level of the channel at the maximum level. 
 
-After phase generator is stopped, the output level of that channel can be fully controlled through the 4-bit volume register. This means the channel can be used as 4-bit D/A.
+After phase generator is stopped, the output level of that channel can be fully controlled through the 4-bit volume register. This means the channel can be used as 4-bit DAC.
 
 # The method
-The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit D/A functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
+The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit DAC functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
 
 ## Setup
 First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the modulator's envelope immediately reaches maximum level after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.
@@ -43,7 +43,7 @@ The instrument should be set to pure-sine instrument whose envelope keeps the ma
 However, if we want to play some music with PCM stream, it is better to avoid using user-defined instrument. 
 To achive this, we need to find pure-sine like sound from [ROM instruments](https://github.com/digital-sound-antiques/emu2413/wiki/YM2413-Estimated-ROM-Instruments). Practically, the candidates are limited to either Flute(4) or Organ(8). Flute is almost similar to pure-sine but its output is 6dB smaller than maxmum level. Organ's output level is 0dB from the maximum but slightly different from pure-sine.
 
-Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM value to write. The register sequence for D/A writing is as follows.
+Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM value to write. The register sequence for DAC writing is as follows.
 
 |REGISTER|VALUE||
 |-|-|-|
@@ -54,5 +54,5 @@ Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM
 For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/96fe32c2f0838f44d9c0b12c73ba80da51facb9e/src/filter/ym2413-dac-table.ts).
 Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
 
-# Appendix: 4-bit D/A test mode?
-There is a rumor that the higher 4-bits of register 10H behaves like 4-bit D/A when bit 0 and 3 of the test register (0FH) is on. However, the author have not confirmed that such functionality exists.
+# Appendix: 4-bit DAC in test mode?
+There is a rumor that the higher 4-bits of register 10H behaves like 4-bit DAC when bit 0 and 3 of the test register (0FH) is on. However, the author have not confirmed that such functionality exists.
