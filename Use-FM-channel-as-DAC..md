@@ -1,0 +1,49 @@
+This document describes a small trick to use YM2413's FM channel as 4bit D/A converter. The trick may not be limited to YM2413, however the author does not confirm other YM family chips.
+
+# Basic idea
+The cycle of phase generator can be stopped by writing 0 to f-number (fnum) register. So we can stop the phase when the channel reaches maximum ouptut level. In other words, we can sustain the level of the channel at the maximum level. 
+
+Then the output level of that channel can be fully controlled through the volume register. This means the channel can be used as log-scale 4-bit D/A.
+
+# The method
+The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit D/A functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
+
+## Setup
+First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the envelope state goes into decay or sustain phase immediately after key-on. The folloing sequence uses the Violin(1) ROM instrument. User-defiend tone can be also adpoted.
+
+|REGISTER|VALUE||
+|-|-|-|
+|0EH|0|disable rhythm mode|
+|16H|08H|FM6 set fnum(bit7:0)=8|
+|17H|08H|FM7 set fnum(bit7:0)=8|
+|18H|08H|FM8 set fnum(bit7:0)=8|
+|46H|1FH|FM6 set violin, minimum volume|
+|47H|1FH|FM7 set violin, minimum volume|
+|48H|1FH|FM8 set violin, minimum volume|
+|26H|10H|FM6 set key-on, blk=0 fnum(bit8)=0|
+|27H|10H|FM7 set key-on, blk=0 fnum(bit8)=0|
+|28H|10H|FM8 set key-on, blk=0 fnum(bit8)=0|
+
+## Wait for max output.
+Then wait `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<19)`.
+`T` is a time that 1 of 4 of phase generator cycle. The channel reaches maximum output level after `T` if we assume pure sine wave is produced from the channel.
+
+In this example, we choose fnum=8, so we need to wait T=330ms.
+
+## Stream PCM data
+Now the volume register is ready to use as D/A. The higher 4-bits of volume register is instrument.
+The instrument should be set to user-defined pure-sine or sine-like ROM instrument. Practically, the candidate ROM instruments are Flute(4) or Organ(8). Flute is almost similar to pure-sine but its output is 6dB smaller than maxmum level. Organ's output level is 0dB from the maximum but less similar to pure-sine than Flute.
+
+Here we choose Organ(8) as a pure-sine substitute and assume that `value` is a PCM value to write, the register sequence for D/A writing is as follows.
+
+|REGISTER|VALUE||
+|-|-|-|
+|46H|8nH|FM6 set Organ, volume n=DACTable[val][0]|
+|47H|8nH|FM7 set Organ, volume n=DACTable[val][1]|
+|48H|8nH|FM8 set Organ, volume n=DACTable[val][2]|
+
+For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/96fe32c2f0838f44d9c0b12c73ba80da51facb9e/src/filter/ym2413-dac-table.ts).
+Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
+
+# Appendix: 4-bit D/A test mode?
+There is a rumor that the higher 4-bits of register 10H behaves like 4-bit D/A when bit 0 and 3 of the test register (0FH) is on. However, the author does not confirm that such functionality exists.
