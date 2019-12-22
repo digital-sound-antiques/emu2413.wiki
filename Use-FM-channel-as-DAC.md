@@ -30,7 +30,7 @@ If we assume pure-sine wave is produced from the channel, the time can be calula
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/1of4sine.png)
 
-For examplem, T=330ms if fnum=8.
+For example, T=330ms at fnum=8.
 
 ## Stream PCM data
 Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
