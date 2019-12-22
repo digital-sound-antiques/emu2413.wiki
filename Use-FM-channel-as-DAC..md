@@ -48,4 +48,4 @@ For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts]
 Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
 
 # Appendix: 4-bit D/A test mode?
-There is a rumor that the higher 4-bits of register 10H behaves like 4-bit D/A when bit 0 and 3 of the test register (0FH) is on. However, the author did not confirm that such functionality exists.
+There is a rumor that the higher 4-bits of register 10H behaves like 4-bit D/A when bit 0 and 3 of the test register (0FH) is on. However, the author have not confirmed that such functionality exists.
