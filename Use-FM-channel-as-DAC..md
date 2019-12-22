@@ -25,8 +25,8 @@ First, set instrument and frequency to the channels. It is important for choosin
 |28H|10H|FM8 set key-on, blk=0 fnum(bit8)=0|
 
 ## Wait for max output.
-Wait `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<19)`.
-`T` is a time that 1 of 4 of phase generator cycle. The channel reaches maximum output level after `T` if we assume pure sine wave is produced from the channel.
+Then we need to wait some time until the channel reaches maximum output level.
+If we assume pure-sine wave is produced from the channel, the time can be calulated by `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<19)`.
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/1of4sine.png)
 
