@@ -3,7 +3,7 @@ This document describes a small trick to use YM2413's FM channel as D/A converte
 # Basic idea
 The cycle of phase generator can be stopped by writing 0 to f-number (fnum) register. So we can stop the phase when the channel reaches maximum ouptut level. In other words, we can sustain the level of the channel at the maximum level. 
 
-After phase generator is stopped, the output level of that channel can be fully controlled through the volume register. This means the channel can be used as log-scale 4-bit D/A.
+After phase generator is stopped, the output level of that channel can be fully controlled through the 4-bit volume register. This means the channel can be used as 4-bit D/A.
 
 # The method
 The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit D/A functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
