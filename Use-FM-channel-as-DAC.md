@@ -17,9 +17,9 @@ First, set instrument and frequency to the channels. It is important for choosin
 |0x16|0x08|FM6 fnum(bit7:0)=8|
 |0x17|0x08|FM7 fnum(bit7:0)=8|
 |0x18|0x08|FM8 fnum(bit7:0)=8|
-|0x46|0x1f|FM6 Violin, volume=15(min)|
-|0x47|0x1f|FM7 Violin, volume=15(min)|
-|0x48|0x1f|FM8 Violin, volume=15(min)|
+|0x46|0x1f|FM6 inst=Violin(1), volume=15(min)|
+|0x47|0x1f|FM7 inst=Violin(1), volume=15(min)|
+|0x48|0x1f|FM8 inst=Violin(1), volume=15(min)|
 |0x26|0x10|FM6 key-on, blk=0 fnum(bit8)=0|
 |0x27|0x10|FM7 key-on, blk=0 fnum(bit8)=0|
 |0x28|0x10|FM8 key-on, blk=0 fnum(bit8)=0|
