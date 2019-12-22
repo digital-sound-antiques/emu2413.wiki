@@ -43,7 +43,7 @@ The instrument should be set to pure-sine instrument whose envelope keeps the ma
 However, if we want to play some music with PCM stream, it is better to avoid using user-defined instrument. 
 To achive this, we need to find pure-sine like sound from [ROM instruments](https://github.com/digital-sound-antiques/emu2413/wiki/YM2413-Estimated-ROM-Instruments). Practically, the candidates are limited to either Flute(4) or Organ(8). Flute is almost similar to pure-sine but its output is 6dB smaller than maxmum level. Organ's output level is 0dB from the maximum but slightly different from pure-sine.
 
-Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM value to write, the register sequence for D/A writing is as follows.
+Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM value to write. The register sequence for D/A writing is as follows.
 
 |REGISTER|VALUE||
 |-|-|-|
