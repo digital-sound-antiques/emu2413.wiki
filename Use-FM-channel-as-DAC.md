@@ -9,7 +9,7 @@ After phase generator is stopped, the output level of that channel can be fully 
 The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit DAC functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
 
 ## Setup
-First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the modulator's envelope immediately reaches maximum level after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.
+First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the modulator's envelope immediately reaches maximum level after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.  
 
 |REGISTER|VALUE||
 |-|-|-|
@@ -23,6 +23,8 @@ First, set instrument and frequency to the channels. It is important for choosin
 |0x26|0x10|FM6 key-on, blk=0 fnum(bit8)=0|
 |0x27|0x10|FM7 key-on, blk=0 fnum(bit8)=0|
 |0x28|0x10|FM8 key-on, blk=0 fnum(bit8)=0|
+
+In the above sequence, the channel frequency is set to 0.76Hz (fnum=8 and blk=0).
 
 ## Wait for max output.
 After key-on, we need to wait some time until the channel reaches maximum output level.
