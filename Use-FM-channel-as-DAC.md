@@ -33,7 +33,7 @@ If we assume pure-sine wave is produced from the channel, the time can be calula
 For examplem, T=330ms if fnum=8.
 
 ## Stream PCM data
-Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for instrument number.
+Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
 The instrument should be set to user-defined pure-sine or sine-like ROM instrument. Practically, the candidate ROM instruments are Flute(4) or Organ(8). Flute is almost similar to pure-sine but its output is 6dB smaller than maxmum level. Organ's output level is 0dB from the maximum but less similar to pure-sine than Flute.
 
 Here we choose Organ(8) as a pure-sine substitute and assume that `value` is a PCM value to write, the register sequence for D/A writing is as follows.
