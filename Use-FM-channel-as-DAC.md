@@ -36,7 +36,7 @@ For example, T=330ms at fnum=8.
 
 ## Stream PCM data
 Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
-The instrument should be set to pure-sine instrument whose envelope keeps the maxmum level after decay phase. Such instrument can be defined by user instrument register 0x00 to 0x07 values as follows.
+The instrument should be set to pure-sine instrument whose carrier envelope preserves the maximum output level through decay or sustain phase (typically EG=1 and SL=0). Such instrument can be defined by user instrument register 0x00 to 0x07 values as follows.
 
 ```
 0x01,0x01,0x3f,0x00,0x00,0xf0,0x0f,0x0f
