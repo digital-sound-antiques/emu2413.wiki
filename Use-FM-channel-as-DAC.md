@@ -34,10 +34,10 @@ For example, T=330ms at fnum=8.
 
 ## Stream PCM data
 Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
-The instrument should be set to pure-sine instrument whose envelope keeps the maxmum level after decay phase. Such instrument can be defined as user voice:
+The instrument should be set to pure-sine instrument whose envelope keeps the maxmum level after decay phase. Such instrument can be defined by user instrument register 00H to 07H values as follows.
 
 ```
-0x01,0x01,0x3f,0x00,0x00,0xf0,0x00,0x0f
+01H,01H,3FH,00H,00H,F0H,0FH,0FH
 ```
 
 However, if we want to play some music with PCM stream, it is better to avoid using user-defined instrument. 
