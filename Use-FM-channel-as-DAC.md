@@ -28,7 +28,7 @@ In the above sequence, the channel frequency is set to 0.76Hz (fnum=8 and blk=0)
 
 ## Wait for max output.
 After key-on, we need to wait some time until the channel reaches maximum output level.
-If we assume pure-sine wave is produced from the channel, the time can be calulated by `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<19)`.
+If we assume pure-sine wave is produced from the channel, the time can be calulated by `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<(19-blk))`.
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/1of4sine.png)
 
