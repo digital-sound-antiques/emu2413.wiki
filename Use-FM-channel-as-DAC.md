@@ -14,15 +14,15 @@ First, set instrument and frequency to the channels. It is important for choosin
 |REGISTER|VALUE||
 |-|-|-|
 |0EH|0|disable rhythm mode|
-|16H|08H|FM6 set fnum(bit7:0)=8|
-|17H|08H|FM7 set fnum(bit7:0)=8|
-|18H|08H|FM8 set fnum(bit7:0)=8|
-|46H|1FH|FM6 set violin, minimum volume|
-|47H|1FH|FM7 set violin, minimum volume|
-|48H|1FH|FM8 set violin, minimum volume|
-|26H|10H|FM6 set key-on, blk=0 fnum(bit8)=0|
-|27H|10H|FM7 set key-on, blk=0 fnum(bit8)=0|
-|28H|10H|FM8 set key-on, blk=0 fnum(bit8)=0|
+|16H|08H|FM6 fnum(bit7:0)=8|
+|17H|08H|FM7 fnum(bit7:0)=8|
+|18H|08H|FM8 fnum(bit7:0)=8|
+|46H|1FH|FM6 Violin, minimum volume|
+|47H|1FH|FM7 Violin, minimum volume|
+|48H|1FH|FM8 Violin, minimum volume|
+|26H|10H|FM6 key-on, blk=0 fnum(bit8)=0|
+|27H|10H|FM7 key-on, blk=0 fnum(bit8)=0|
+|28H|10H|FM8 key-on, blk=0 fnum(bit8)=0|
 
 ## Wait for max output.
 Then we need to wait some time until the channel reaches maximum output level.
@@ -33,16 +33,16 @@ If we assume pure-sine wave is produced from the channel, the time can be calula
 For examplem, T=330ms if fnum=8.
 
 ## Stream PCM data
-Now the volume register is ready to use as D/A. The higher 4-bits of volume register is instrument.
+Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for instrument number.
 The instrument should be set to user-defined pure-sine or sine-like ROM instrument. Practically, the candidate ROM instruments are Flute(4) or Organ(8). Flute is almost similar to pure-sine but its output is 6dB smaller than maxmum level. Organ's output level is 0dB from the maximum but less similar to pure-sine than Flute.
 
 Here we choose Organ(8) as a pure-sine substitute and assume that `value` is a PCM value to write, the register sequence for D/A writing is as follows.
 
 |REGISTER|VALUE||
 |-|-|-|
-|46H|8nH|FM6 set Organ, volume n=DACTable[val][0]|
-|47H|8nH|FM7 set Organ, volume n=DACTable[val][1]|
-|48H|8nH|FM8 set Organ, volume n=DACTable[val][2]|
+|46H|8nH|FM6 Organ, volume n=DACTable[val][0]|
+|47H|8nH|FM7 Organ, volume n=DACTable[val][1]|
+|48H|8nH|FM8 Organ, volume n=DACTable[val][2]|
 
 For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/96fe32c2f0838f44d9c0b12c73ba80da51facb9e/src/filter/ym2413-dac-table.ts).
 Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
