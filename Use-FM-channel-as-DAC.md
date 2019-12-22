@@ -39,7 +39,7 @@ Now the volume register is ready to use as D/A. The higher 4-bits of volume regi
 The instrument should be set to pure-sine instrument whose carrier envelope preserves the maximum output level through decay or sustain phase (typically EG=1 and SL=0). Such instrument can be defined by user instrument register 0x00 to 0x07 values as follows.
 
 ```
-0x01,0x01,0x3f,0x00,0x00,0xf0,0x0f,0x0f
+0x21,0x21,0x3f,0x00,0x00,0xf0,0x0f,0x0f
 ```
 
 However, if we want to play some music with PCM stream, it is better to avoid using user-defined instrument. 
