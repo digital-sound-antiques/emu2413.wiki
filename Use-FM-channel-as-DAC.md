@@ -55,5 +55,5 @@ Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM
 |0x47|0x8n|FM7 inst=Organ, volume n=`DACTable[val][1]`|
 |0x48|0x8n|FM8 inst=Organ, volume n=`DACTable[val][2]`|
 
-For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/96fe32c2f0838f44d9c0b12c73ba80da51facb9e/src/filter/ym2413-dac-table.ts).
+For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/study/ym2612_to_ym2413/src/filter/ym2413-dac-table.ts).
 Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
