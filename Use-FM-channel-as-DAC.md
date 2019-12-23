@@ -1,6 +1,6 @@
 This document describes a small trick to use YM2413's FM channel as D/A converter (DAC). This trick may not be limited to YM2413, however the author have not confirmed on other YM families.
 
-- [Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-fm-channel-dac-streaming]
+- [Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-fm-channel-dac-streaming)
 
 Note: this is different from [4-bit DAC in test mode](https://github.com/digital-sound-antiques/emu2413/wiki/4-bit-DAC-in-test-mode).
 
