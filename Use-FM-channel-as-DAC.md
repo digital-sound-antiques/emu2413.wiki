@@ -55,14 +55,3 @@ Here we choose Organ(8) as a pure-sine substitute and assume that `val` is a PCM
 
 For optimized DACTable and generation code for YM2413, see [ym2413-dac-table.ts](https://github.com/digital-sound-antiques/node-spfm/blob/96fe32c2f0838f44d9c0b12c73ba80da51facb9e/src/filter/ym2413-dac-table.ts).
 Since YM2413's volume register is the same as PSG (4-bit, log-scale, 3dB/step), [PCM on PSG](http://www.msxdev.com/articles/psg_sample.php) is useful to understand the table generation.
-
-# Appendix: 4-bit DAC in test mode?
-
-This is an another appoach. The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit DAC if some bits on test register (0FH) is on. The author simply confirmed that the following step works (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for information).
-
-- Write r# 0x30 to 0xff 
-- Write r# 0x0f to 0xff
-- Write r# 0x20 to 0xff
-- Then send PCM (data & 0xf0) to 0x10
-
-The above step is for FM1 channel. It also works on the other channels. In test mode, normal FM sysnthesis seems to be disabled. However test register's specification is still unknown. Now investigating.
