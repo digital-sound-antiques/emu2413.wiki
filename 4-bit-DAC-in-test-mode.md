@@ -11,4 +11,4 @@ The author confirmed that the following step works (Thanks [Laurens](https://twi
 
 where n=0,1,2 or 3. (n=8 also works, but it seems to be overwarp with other n's case).
 
-In test mode, normal FM channels cannot be used. 
+In test mode, normal FM instrument sound cannot be produced. 
