@@ -11,4 +11,4 @@ Although the test register's detailed specification is still unknown, the author
 
 where n=0,1,2 or 3. (n=8 also works, but it seems to be overwarp with other n's case).
 
-In test mode, normal FM sysnthesis cannot be used. 
+In test mode, normal FM channels cannot be used. 
