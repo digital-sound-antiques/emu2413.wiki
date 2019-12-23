@@ -5,7 +5,7 @@ This document describes a small trick to use YM2413's FM channel as D/A converte
 Note: this approach is different from [4-bit DAC in test mode](https://github.com/digital-sound-antiques/emu2413/wiki/4-bit-DAC-in-test-mode).
 
 # Basic idea
-The cycle of phase generator can be stopped by writing 0 to f-number (fnum) register. So we can stop the phase increments when the channel reaches maximum ouptut level. In other words, we can sustain the level of the channel at the maximum level. 
+The cycle of phase generator can be stopped by writing 0 to f-number (fnum) register. So we can stop the phase counter when the channel reaches maximum ouptut level. In other words, we can sustain the level of the channel at the maximum level. 
 
 After phase generator is stopped, the output level of that channel can be fully controlled through the 4-bit volume register. This means the channel can be used as 4-bit DAC.
 
