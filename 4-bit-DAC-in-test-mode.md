@@ -12,5 +12,5 @@ The author confirmed that the following step works (Thanks [Laurens](https://twi
 where n=0,1,2 or 3. (n=8 also works, but it seems to be overwarp with other n's case).
 
 # Notes
-- In test mode, normal FM instrument sound cannot be produced.
+- In this test mode, normal FM instrument sound cannot be produced. 
 - DAC scale is not linear. The output may be a lookup value of sine table by halted phase counter. This lookup does not follow pure sine curve since FM modulation is still alive).
