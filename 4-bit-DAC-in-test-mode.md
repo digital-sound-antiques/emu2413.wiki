@@ -7,4 +7,4 @@ The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit liear DAC if 
 
 where `n=0,1,2,3 or 8`.
 
-In test mode, normal FM sysnthesis are disabled. 
+In test mode, normal FM sysnthesis cannot be used. 
