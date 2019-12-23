@@ -5,6 +5,6 @@ The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit liear DAC if 
 - Write r# 0x2n to 0xff
 - Then send PCM (data & 0xf0) to 0x10
 
-where `n=0,1,2,3 or 8`.
+where n=0,1,2,3. (n=8 also works, but it seems to be overwarp with n=0 or 1 case).
 
 In test mode, normal FM sysnthesis cannot be used. 
