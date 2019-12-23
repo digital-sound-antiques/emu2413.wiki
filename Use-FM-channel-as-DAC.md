@@ -9,7 +9,7 @@ After phase generator is stopped, the output level of that channel can be fully 
 The YM2413's volume register is 4-bit log-scale. So single channel is not enough for both volume and resolution. Here we use three FM channels (FM 6,7,8) to realize about 9-bit DAC functionality. It is similar to the way of well-known [PSG-PCM](http://www.msxdev.com/articles/psg_sample.php) approach.
 
 ## Setup
-First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the modulator's envelope has no attack phase after key-on. The folloing sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.  
+First, set instrument and frequency to the channels. It is important for choosing instrument that the modulator's attack is the fastest (i.e. AR=15) to make sure the modulator's envelope has no attack phase after key-on. The following sequence uses the Violin(1) ROM instrument. Any proper user-defiend tone can be also adopted.  
 
 |REGISTER|VALUE||
 |-|-|-|
@@ -28,11 +28,11 @@ In the above sequence, the channel frequency is set to 0.76Hz (fnum=8 and blk=0)
 
 ## Wait for max output.
 After key-on, we need to wait some time until the channel reaches maximum output level.
-If we assume pure-sine wave is produced from the channel, the time can be calulated by `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<(19-blk))`.
+If we assume the multiple level on carrier slot is 1 (depends on the selected instrument), and pure-sine wave is produced from the channel, the time can be calulated by `T=(1000/freq/4)` milliseconds where `freq = fnum * 3579545 / 72 / (1<<(19-blk))`. 
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/1of4sine.png)
 
-For example, T=330ms at fnum=8.
+For example, T=330ms at fnum=8 and blk=0.
 
 ## Stream PCM data
 Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
