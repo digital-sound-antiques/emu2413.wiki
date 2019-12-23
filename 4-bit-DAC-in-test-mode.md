@@ -4,7 +4,7 @@ The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit DAC if some b
 
 The author confirmed that the following step works (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
 
-- Write 05H to reg 0FH 
+- Write 0FH to reg 0FH 
 - Write F0H to reg 3nH  
 - Write 1FH to reg 2nH 
 - Then send PCM (data & F0H) to reg 1nH
