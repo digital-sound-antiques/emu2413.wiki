@@ -39,7 +39,7 @@ If we assume the multiple level on carrier slot is 1 (depends on the selected in
 For example, T=330ms at fnum=8 and blk=0.
 
 ## Stream PCM data
-Now the volume register is ready to use as D/A. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
+Now the volume register is ready to use as DAC. The higher 4-bits of volume register is for [instrument number](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map).
 The instrument should be set to pure-sine instrument whose carrier envelope preserves the maximum output level through decay or sustain phase (typically EG=1 and SL=0). Such instrument can be defined by user instrument register 0x00 to 0x07 values as follows.
 
 ```
