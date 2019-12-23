@@ -4,7 +4,7 @@ The higher 4-bits of F-Number(L) register (0x10) behaves like 4-bit DAC if some 
 
 The author confirmed that the following step works (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
 
-- Write 0x0f to reg 0x0f 
+- Write 0x05 to reg 0x0f 
 - Write 0xf0 to reg 0x3n  
 - Write 0x1f to reg 0x2n 
 - Then send PCM (data & 0xf0) to reg 0x1n
