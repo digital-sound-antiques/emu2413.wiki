@@ -1,6 +1,6 @@
 The higher 4-bits of F-Number(L) register (0x10) behaves like 4-bit liear DAC if some bits on test register (0x0f) are on.
 
-- [🔉 Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-test-mode-4-bit-dac)
+- [:sound: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-test-mode-4-bit-dac)
 
 Although the test register's detailed specification is still unknown, the author confirmed that the following step works (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
 
