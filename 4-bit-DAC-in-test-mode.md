@@ -1,8 +1,8 @@
 From conclusion, there is no manufacturer intended hidden 4-bit DAC functionality. There is a way to realize DAC with normal channels by setting carefully test mode, frequency and voice registers. 
 
 # A 4-bit DAC rumor
-There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (10H) behaves 
- 4-bit DAC if some bits on test register (0FH) are on. 
+There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (R#16) behaves 
+ 4-bit DAC if some bits on test register (R#15) are on. 
 
 The Clubguide Magazine #3, which was referred as the fact of 4-bit DAC mode, uses the following steps to stream 4-bit PCM data (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
 
