@@ -1,4 +1,4 @@
-From conclusion, there is no manufacturer intended hidden DAC functionality. There is a way to realize DAC with normal channels by setting carefully test mode, frequency and voice registers. 
+From conclusion, there is no manufacturer intended hidden DAC functionality. There is a way to realize DAC by setting carefully test mode, frequency and voice registers. 
 
 # A 4-bit DAC rumor
 There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (R#16) behaves 
@@ -27,18 +27,20 @@ Note that in the above case 255 is written to R#48. This select Electric Guitar(
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). It is no need to set bit 0, if we set sustainable tone by using user-defined envelope.
 
 # Realize accurate DAC in test mode
-We can realize more accurate DAC by setting pure-sine user voice to the channel.
+We can realize more accurate DAC by setting pure-sine user voice to the channel (The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet).
 
 - Set pure sine, ML=4, sustainable tone as user voice
   - Write 0x00, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
-- Write 0x04 to R#15 
+- Write 0x04 to R#15 (Set bit 2 to 1)
 - Write 0x1e to R#32 (Key-on and set BLK=7 and F-Number(H)=0)
 
 ML=4 and block=7 are important. Because of these, F-Number register is mapped in the 19-bit phase counter as following. Thus we can index ROM sine table directly by writing F-Number(L) register.
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/pg_mapping.png)
 
-To stream PCM, write PCM2IDX[data] to R#16 where data is 8-bit unsigned PCM data and PCM2IDX is a conversion table from a linear PCM value to a ROM sine table index. The author uses INVSIN table as follows.
+To stream PCM, write `PCM2IDX[data]` to R#16 where `data` is 8-bit unsigned PCM data and `PCM2IDX` is a conversion table from a linear PCM value to a ROM sine table index. The author uses the following table.
+
+- [:speaker: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-dac-test)
  
 ```
 unsinged char PCM2IDX[]={
@@ -59,4 +61,3 @@ unsinged char PCM2IDX[]={
 173, 174, 176, 177, 179, 180, 181, 183, 184, 186, 187, 189, 191, 192, 194, 196, 
 198, 199, 201, 203, 205, 208, 210, 212, 215, 217, 220, 223, 227, 231, 235, 241 }
 ```
-
