@@ -41,7 +41,7 @@ ML=4 and block=7 are important. Because of these, F-Number register is mapped in
 
 To stream PCM, write `PCM2IDX[data]` to R#16 where `data` is 8-bit unsigned PCM data and `PCM2IDX` is a conversion table from a linear PCM value to a ROM sine table index. The author tested with the following table which contains 201 output levels for 256 input range (approximately 7.65bits PCM).
 
-- [:speaker: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-dac-test)
+- [:speaker: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-dac-test) (3-channels are accumlated)
  
 ```
 unsinged char PCM2IDX[]={
