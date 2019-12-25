@@ -44,7 +44,7 @@ To stream PCM, write `PCM2IDX[data]` to R#16 where `data` is 8-bit unsigned PCM 
 - [:speaker: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-dac-test) (3-channels are accumlated)
  
 ```
-unsinged char PCM2IDX[]={
+unsinged char PCM2IDX[256]={
  0, 0, 1, 1, 2, 3, 3, 4, 5, 5, 6, 7, 7, 8, 8, 9, 
 10, 10, 11, 12, 12, 13, 14, 14, 15, 15, 16, 17, 17, 18, 19, 19, 
 20, 21, 21, 22, 22, 23, 24, 24, 25, 26, 26, 27, 28, 28, 29, 30, 
