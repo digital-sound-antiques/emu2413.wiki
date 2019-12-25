@@ -26,7 +26,7 @@ Note that in the above case 255 is written to R#48. This selects Electric Guitar
 
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). It is no need to set bit 0, if we set sustainable tone by using user-defined envelope.
 
-# Realize nearly 7.5bit DAC in test mode
+# Realize nearly 7.6bit DAC in test mode
 We can realize a DAC more sophisticated way by setting pure-sine user voice to the channel. The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet.
 
 - Set pure sine, ML=4, sustainable tone as user voice
@@ -38,7 +38,7 @@ ML=4 and block=7 are important. Because of these, F-Number register is mapped in
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/pg_mapping.png)
 
-To stream PCM, write `PCM2IDX[data]` to R#16 where `data` is 8-bit unsigned PCM data and `PCM2IDX` is a conversion table from a linear PCM value to a ROM sine table index. The author uses the following table.
+To stream PCM, write `PCM2IDX[data]` to R#16 where `data` is 8-bit unsigned PCM data and `PCM2IDX` is a conversion table from a linear PCM value to a ROM sine table index. The author tested with the following table which contains 201 output levels (approximately 7.65bits PCM).
 
 - [:speaker: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-dac-test)
  
