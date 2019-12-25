@@ -27,7 +27,7 @@ Note that in the above case, 255 is written to R#48. This selects Electric Guita
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). This is the reason why DAC output is not muted even minimum volume is set to the channel. Actually, it is no need to set bit 0 if we keep envelope output maximum in another way, for example, set sustainable tone by using user-defined envelope.
 
 # Realize 7.5bit DAC in test mode
-We can realize a DAC in more sophisticated way by setting pure-sine user voice to the channel. The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet.
+We can realize a DAC in more sophisticated way by setting pure-sine user voice to the channel. The original idea came from  [Laurens's tweet](https://twitter.com/Grauw/status/1209197442207498245?s=20).
 
 - Set pure sine, ML=4, sustainable tone as user voice
   - Write 0x00, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
