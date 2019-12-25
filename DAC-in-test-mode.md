@@ -34,7 +34,7 @@ We can realize a DAC more sophisticated way by setting pure-sine user voice to t
 - Write 0x04 to R#15 (Set bit 2 to 1)
 - Write 0x1e to R#32 (Key-on and set BLK=7 and F-Number(H)=0)
 
-ML=4 and block=7 are important. Because of these, F-Number register is mapped in the 19-bit phase counter as following. Thus we can index ROM sine table directly by writing F-Number(L) register.
+ML=4 and block=7 are important. Because of these, F-Number register is mapped in the 19-bit phase counter as following. Thus we can index the first quarter of ROM sine table directly by writing F-Number(L) register.
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/pg_mapping.png)
 
