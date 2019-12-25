@@ -26,7 +26,7 @@ Note that in the above case 255 is written to R#48. This selects Electric Guitar
 
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). It is no need to set bit 0, if we set sustainable tone by using user-defined envelope.
 
-# Realize nearly 8bit DAC in test mode
+# Realize nearly 7.5bit DAC in test mode
 We can realize a DAC more sophisticated way by setting pure-sine user voice to the channel. The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet.
 
 - Set pure sine, ML=4, sustainable tone as user voice
