@@ -1,5 +1,5 @@
 There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit DAC if some bits on test register (0FH) are on. 
-The following step is the way by using The Clubguide Magazine #3 to stream 4-bit PCM data (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
+The following step is the way used by The Clubguide Magazine #3 to stream 4-bit PCM data (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
 
 - Write 255 to R#15 
 - Write 255 to R#48
