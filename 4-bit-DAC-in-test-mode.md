@@ -1,4 +1,4 @@
-From conclusion, there is no manufacturer intended hidden 4-bit DAC functionality. There is a way to simulate DAC with YM2413 operator slots by setting carefully test mode, frequency and voice registers. 
+From conclusion, there is no manufacturer intended hidden 4-bit DAC functionality. There is a way to realize DAC with normal channels by setting carefully test mode, frequency and voice registers. 
 
 # A 4-bit DAC rumor
 There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (10H) behaves 
