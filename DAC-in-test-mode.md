@@ -17,7 +17,7 @@ The following sample was recorded from real YM2413 chip by using the method abov
 
 However, this does not mean that there is 4-bit DAC functionality. In this case, higher 4-bits of R#16 coincidentally behaves like 4-bit DAC.
 
-# Why R#16 behaves as DAC?
+## Why R#16 behaves as a DAC?
 The notatable point is that the TEST register (R#15) bit 2 is set in the case above. According to YM2413 TEST register section of [this document](https://siliconpr0n.org/archive/doku.php?id=vendor:yamaha:opl2), if bit 2 is set, the phase generator offset will resets to 0 every YM2413 slot cycle. The phase counter value will be fixed to the phase increment value which derived from f-number, block and and multiple level of instrument.
 
 The phase counter is 19-bit length and the higher 10-bits are used as lookup index of sine ROM table. This means that, when the bit 2 of R#15 is set, we can lookup desired index of sine table by setting frequency registers (0x1n, 0x2n). Thus the desired DAC output can be obtained. 
@@ -27,7 +27,7 @@ Note that in the above case 255 is written to R#48. This select Electric Guitar(
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). It is no need to set bit 0, if we set sustainable tone by using user-defined envelope.
 
 # Realize accurate DAC in test mode
-We can realize more accurate DAC by setting pure-sine user voice to the channel (The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet).
+We can realize a DAC more sophisticated way by setting pure-sine user voice to the channel. The original idea came from  [Laurens](https://twitter.com/Grauw/status/1209197442207498245?s=20)'s tweet.
 
 - Set pure sine, ML=4, sustainable tone as user voice
   - Write 0x00, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
