@@ -22,4 +22,4 @@ The notatable point is that the TEST register (R#15) bit 2 is set in the case ab
 
 The phase counter is 19-bit length and the higher 10-bits are offset in sine ROM table. This means that we can index sine table by frequency registers (0x1n, 0x2n) and voice parameter. So when we set proper multiple level and proper value to frequency registers, the desired point of sine ROM table can be lookuped. This means that it is possible to use frequency registers as desired DAC.
 
-In the Clubguide Magazine #3 case, R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). 
+In the case above, R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). 
