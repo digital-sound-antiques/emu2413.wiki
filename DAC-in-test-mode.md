@@ -32,6 +32,7 @@ We can realize a DAC more sophisticated way by setting pure-sine user voice to t
 - Set pure sine, ML=4, sustainable tone as user voice
   - Write 0x00, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
 - Write 0x04 to R#15 (Set bit 2 to 1)
+- Write 0x00 to R#48 (Select user-defined voice and max volume)
 - Write 0x1e to R#32 (Key-on and set BLK=7 and F-Number(H)=0)
 
 ML=4 and block=7 are important. Because of these, F-Number register is mapped in the 19-bit phase counter as following. Thus we can index the first quarter of sine table directly by writing F-Number(L) register.
