@@ -22,4 +22,4 @@ The notatable point is that the TEST register (R#15) bit 2 is set in the case ab
 
 The phase counter is 19-bit length and the higher 10-bits are used as lookup index of sine ROM table. This means that, when the bit 2 of R#15 is set, we can lookup desired index of sine table by setting frequency registers (0x1n, 0x2n). Thus the desired DAC output can be obtained. 
 
-In the case above, R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). 
+In the case above, R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). It is no need to set bit 0, if we set sustainable tone by using user-defined envelope.
