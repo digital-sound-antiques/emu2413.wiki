@@ -1,17 +1,19 @@
-The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit DAC if some bits on test register (0FH) are on.
+There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (10H) behaves like 4-bit DAC if some bits on test register (0FH) are on. 
+The following step is the way by using The Clubguide Magazine #3 to stream 4-bit PCM data (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
+
+- Write 255 to R#15 
+- Write 255 to R#48
+- Write 255 to R#32 
+- Then send PCM `(data AND F0H)` to R#16
+
+The following sample was recorded from real YM2413 chip by using the method above.
 
 - [:sound: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-test-mode-4-bit-dac)
 
-The author confirmed that the following step works (Thanks [Laurens](https://twitter.com/Grauw/status/1208845242201509888) for detailed information).
+However, this does not mean YM2413 has an extra 4-bit DAC functionality. In this case, higher 4-bits of R#16 just happend to behave like 4-bit DAC.
 
-- Write `0FH` to R#0FH 
-- Write `F0H` to R#3nH  
-- Write `1FH` to R#2nH 
-- Then send PCM `(data AND F0H)` to R#1nH
+The notatable point is that TEST register (R#15) bit 2 is set in the sample above. If bit 2 is set, the phase generator offset will resets to 0 every YM2413 slot cycle and the phase counter value will be fixed to the phase increment value which derived from f-number, block and and multiple level of instrument.
 
-where n=0,1,2 or 3. (n=8 also works, but it seems to be overwarp with other n's case).
+The phase counter is 19-bit length and the higher 10-bits are offset in sine ROM table. This means that we can index sine table by frequency registers (0x1n, 0x2n) and voice parameter. So when we set proper multiple level and proper value to frequency registers, the desired point of sine ROM table can be lookuped. This means that it is possible to use frequency registers as desired DAC.
 
-# Notes
-- In this test mode, both phase counter and envelope units are stopped. Thus normal FM instrument sound cannot be produced. 
-- DAC scale is not exactly linear since the output may be a value from sine-table, lookuped by halted phase counter. Further, this lookup does not follow pure sine curve since FM modulation is still alive.
-- PCM data mask `(data AND F8H)` also works (5-bits DAC??).
+In the above sample, R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). 
