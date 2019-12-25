@@ -13,7 +13,7 @@ The following sample was recorded from real YM2413 chip by using the method abov
 
 - [:sound: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-test-mode-4-bit-dac)
 
-However, this does not mean that YM2413 has an manufacturer intended 4-bit DAC functionality. In this case, higher 4-bits of R#16 coincidentally behaves like 4-bit DAC.
+However, this does not mean that there is 4-bit DAC functionality. In this case, higher 4-bits of R#16 coincidentally behaves like 4-bit DAC.
 
 The notatable point is that TEST register (R#15) bit 2 is set in the sample above. According to YM2413 TEST register section of [this document](https://siliconpr0n.org/archive/doku.php?id=vendor:yamaha:opl2), if bit 2 is set, the phase generator offset will resets to 0 every YM2413 slot cycle and the phase counter value will be fixed to the phase increment value which derived from f-number, block and and multiple level of instrument.
 
