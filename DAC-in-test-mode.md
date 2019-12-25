@@ -30,11 +30,11 @@ We also need to pay attention that R#15 bit 0 is also set. This disables the env
 We can realize more accurate DAC by setting pure-sine user voice to the channel.
 
 - Set pure sine, ML=4, sustainable tone as user voice
-  - Write 0x01, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
-- Write 0x04 to R#15
-- Write 0x1e to R#32 (Set block=7 and key-on)
+  - Write 0x00, 0x24, 0x3f, 0x00, 0x00, 0xf0, 0x0f, 0x0f to R#0-7
+- Write 0x04 to R#15 
+- Write 0x1e to R#32 (Key-on and set BLK=7 and F-Number(H)=0)
 
-ML=4 and block=7 are important. Because of these, the 19-bit phase counter and frequency register is mapped as following. Thus Writing F-Number(L) directly index ROM sine table.
+ML=4 and block=7 are important. Because of these, F-Number register is mapped in the 19-bit phase counter as following. Thus we can index ROM sine table directly by writing F-Number(L) register.
 
 ![](https://raw.githubusercontent.com/wiki/digital-sound-antiques/emu2413/images/pg_mapping.png)
 
