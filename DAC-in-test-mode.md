@@ -15,14 +15,14 @@ The following sample was recorded from real YM2413 chip by using the method abov
 
 - [:sound: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-test-mode-4-bit-dac)
 
-However, this does not mean that there is 4-bit DAC functionality. In this case, higher 4-bits of R#16 coincidentally behaves like 4-bit DAC.
+However, this does not mean that there is a standalone 4-bit DAC circuit. In this case, higher 4-bits of R#16 coincidentally behaves like 4-bit DAC.
 
 ## Why R#16 behaves as a DAC?
 The notatable point is that the TEST register (R#15) bit 2 is set in the case above. According to YM2413 TEST register section of [this document](https://siliconpr0n.org/archive/doku.php?id=vendor:yamaha:opl2), if bit 2 is set, the phase generator offset will resets to 0 every YM2413 slot cycle. The phase counter value will be fixed to the phase increment value which derived from f-number, block and and multiple level of instrument.
 
 The phase counter is 19-bit length and the higher 10-bits are used as lookup index of sine ROM table. This means that, when the bit 2 of R#15 is set, we can lookup desired index of sine table by setting frequency registers (0x1n, 0x2n). Thus the desired DAC output can be obtained. 
 
-Note that in the above case 255 is written to R#48. This selects Electric Guitar(15) instrument and set minimum volume to the channel. Electric Guitar tone does not follow pure sine. Thus the resulting output of writing R#16 might be a borken apporoximately DAC-like something.
+Note that in the above case, 255 is written to R#48. This selects Electric Guitar(15) instrument and set minimum volume to the channel. Electric Guitar tone does not follow pure sine. Thus the resulting output of writing R#16 might be a borken apporoximately DAC-like something.
 
 We also need to pay attention that R#15 bit 0 is also set. This disables the envelope generator and its output will be forced to zero (max volume). This is the reason why DAC output is not muted even minimum volume is set to the channel. Actually, it is no need to set bit 0 if we keep envelope output maximum in another way, for example, set sustainable tone by using user-defined envelope.
 
