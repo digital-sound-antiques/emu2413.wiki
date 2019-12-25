@@ -20,7 +20,7 @@ However, this does not mean that there is a standalone 4-bit DAC circuit. In thi
 ## Why R#16 behaves as a DAC?
 The notatable point is that the TEST register (R#15) bit 2 is set in the case above. According to YM2413 TEST register section of [this document](https://siliconpr0n.org/archive/doku.php?id=vendor:yamaha:opl2), if bit 2 is set, the phase generator offset will resets to 0 every YM2413 slot cycle. The phase counter value will be fixed to the phase increment value which derived from f-number, block and and multiple level of instrument.
 
-The phase counter is 19-bit length and the higher 10-bits are used as lookup index of sine ROM table. This means that, when the bit 2 of R#15 is set, we can lookup desired index of sine table by setting frequency registers (0x1n, 0x2n). Thus the desired DAC output can be obtained. 
+The phase counter is 19-bit length and the higher 10-bits are used as a lookup index of sine ROM table. This means that, when the bit 2 of R#15 is set, we can lookup desired index of sine table by setting frequency registers (0x1n, 0x2n). Thus the desired DAC output can be obtained. 
 
 Note that in the above case, 255 is written to R#48. This selects Electric Guitar(15) instrument and set minimum volume to the channel. Electric Guitar tone does not follow pure sine. Thus the resulting output of writing R#16 might be a borken apporoximately DAC-like something.
 
