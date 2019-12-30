@@ -63,4 +63,4 @@ unsinged char PCM2IDX[256]={
 198, 199, 201, 203, 205, 208, 210, 212, 215, 217, 220, 223, 227, 231, 235, 241 }
 ```
 
-Updated: more sophisticated table is calcurated by Laurens. See [the demo movie](https://www.youtube.com/watch?v=jKOGQN9hM6E) for detail.
+Updated: more sophisticated table has been calcurated by Laurens. See [the demo movie](https://www.youtube.com/watch?v=jKOGQN9hM6E) for detail.
