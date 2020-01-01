@@ -1,5 +1,9 @@
 From conclusion, there is no standalone 4-bit DAC circuit. There is a way to realize 7.5-bit DAC by using the normal channel with setting carefully test mode, frequency and voice registers. 
 
+### Note
+- This approach is different from [Use FM channel as DAC](https://github.com/digital-sound-antiques/emu2413/wiki/Use-FM-channel-as-DAC).
+- If you would like to get VGM files for test, [vgm-conv](https://github.com/digital-sound-antiques/vgm-conv) is useful. 
+
 # A 4-bit DAC rumor
 There was a rumor that YM2413 has 4-bit DAC test mode: The higher 4-bits of F-Number(L) register (R#16) behaves 
  4-bit DAC if some bits on test register (R#15) are on. 
