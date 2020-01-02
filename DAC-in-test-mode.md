@@ -67,4 +67,4 @@ unsinged char PCM2IDX[256]={
 198, 199, 201, 203, 205, 208, 210, 212, 215, 217, 220, 223, 227, 231, 235, 241 }
 ```
 
-Updated: more sophisticated table has been calcurated by Laurens. See [the 15.7KHz playback demo on real chip](https://www.youtube.com/watch?v=jKOGQN9hM6E) for detail.
+Updated: more sophisticated table has been calcurated by Laurens. See [the 15.7KHz playback demo on real chip](https://www.youtube.com/watch?v=jKOGQN9hM6E) and [this thread](https://www.msx.org/forum/development/msx-development/limitations-msx-music?page=2) for detail.
