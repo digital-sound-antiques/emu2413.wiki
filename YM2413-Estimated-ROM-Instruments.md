@@ -22,6 +22,7 @@
 # MGSDRV MML
 ```
 #opll_mode 0
+#tempo 120
 
 @16={ ; Violin
 ;       TL FB
@@ -127,8 +128,6 @@
 ; AR DR SL RR KL MT AM VB EG KR WF
   15, 1,12, 0, 2, 1, 0, 1, 0, 0, 0,
   14, 4, 1, 3, 0, 1, 0, 1, 0, 0, 0 }
-
-#tempo 120
 
 9 v15 l2
 
