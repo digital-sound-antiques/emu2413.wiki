@@ -21,110 +21,114 @@
 
 # MGSDRV MML
 ```
-@16={ ; Violin		
-;       TL FB		
-        30, 7		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  13, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0,		
-   7, 8, 1, 7, 0, 1, 0, 1, 1, 0, 1 }		
-		
-@17={ ; Guitar		
-;       TL FB		
-        26, 5		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  13, 8, 2, 3, 0, 3, 0, 0, 0, 1, 1,		
-  15, 7, 1, 3, 0, 1, 0, 1, 0, 0, 0 }		
-		
-@18={ ; Piano		
-;       TL FB		
-        25, 0		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  15, 2, 2, 1, 2, 3, 0, 0, 0, 1, 0,		
-  13, 4, 2, 3, 0, 1, 0, 0, 0, 0, 0 }		
-		
-@19={ ; Flute		
-;       TL FB		
-        14, 7		
-; AR DR SL RR KL MT AM VB EG KR WF		
-   8,13, 7, 0, 0, 1, 0, 0, 0, 1, 0,		
-   6, 4, 2, 7, 0, 1, 0, 1, 1, 0, 0 }		
-		
-@20={ ; Clarinet		
-;       TL FB		
-        30, 6		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  14, 1, 0, 1, 0, 2, 0, 0, 1, 1, 0,		
-   7, 6, 2, 8, 0, 1, 0, 0, 1, 0, 0 }		
-		
-@21={ ; Oboe		
-;       TL FB		
-        22, 5		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  14, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0,		
-   7, 1, 1, 8, 0, 2, 0, 0, 1, 0, 0 }		
-		
-@22={ ; Trumpet		
-;       TL FB		
-        29, 7		
-; AR DR SL RR KL MT AM VB EG KR WF		
-   8, 2, 1, 1, 0, 1, 0, 0, 1, 0, 0,		
-   8, 1, 0, 7, 0, 1, 0, 1, 1, 0, 0 }		
-		
-@23={ ; Organ		
-;       TL FB		
-        45, 3		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  11, 0, 0, 0, 0, 3, 0, 0, 1, 1, 0,		
-   7, 0, 0, 7, 0, 1, 0, 0, 1, 0, 1 }		
-		
-@24={ ; Horn		
-;       TL FB		
-        27, 6		
-; AR DR SL RR KL MT AM VB EG KR WF		
-   6, 4, 1, 0, 0, 1, 0, 1, 1, 0, 0,		
-   6, 5, 1, 7, 0, 1, 0, 1, 1, 0, 0 }		
-		
-@25={ ; Synthesizer		
-;       TL FB		
-        11, 3		
-; AR DR SL RR KL MT AM VB EG KR WF		
-   8, 5, 8, 1, 0, 1, 0, 1, 0, 0, 1,		
-  15, 0, 0, 7, 0, 1, 0, 1, 1, 0, 1 }		
-		
-@26={ ; Harpsicode		
-;       TL FB		
-        3, 1		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  14,10, 1, 0, 2, 3, 0, 0, 1, 1, 0,		
-  14,15, 0, 4, 0, 1, 0, 0, 0, 0, 1 }		
-		
-@27={ ; Vibraphone		
-;       TL FB		
-        32, 7		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  15,14, 2, 2, 0, 7, 0, 0, 0, 1, 0,		
-  15, 7, 2, 2, 0, 1, 1, 1, 0, 0, 0 }		
-		
-@28={ ; Synthesizer Bass		
-;       TL FB		
-        12, 5		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  13, 2, 4, 0, 0, 1, 0, 1, 1, 0, 0,		
-  15, 5, 4, 2, 0, 0, 0, 1, 0, 1, 0 }		
-		
-@29={ ; Acoustic Bass		
-;       TL FB		
-        22, 3		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  14, 4, 0, 3, 1, 1, 0, 0, 0, 0, 0,		
-   9, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0 }		
-		
-@30={ ; Electric Guitar		
-;       TL FB		
-        9, 3		
-; AR DR SL RR KL MT AM VB EG KR WF		
-  15, 1,12, 0, 2, 1, 0, 1, 0, 0, 0,		
-  14, 4, 1, 3, 0, 1, 0, 1, 0, 0, 0 }		
+#opll_mode 0
+
+@16={ ; Violin
+;       TL FB
+        30, 7,
+; AR DR SL RR KL MT AM VB EG KR WF
+  13, 0, 0, 0, 0, 1, 0, 1, 1, 1, 0,
+   7, 8, 1, 7, 0, 1, 0, 1, 1, 0, 1 }
+
+@17={ ; Guitar
+;       TL FB
+        26, 5,
+; AR DR SL RR KL MT AM VB EG KR WF
+  13, 8, 2, 3, 0, 3, 0, 0, 0, 1, 1,
+  15, 7, 1, 3, 0, 1, 0, 1, 0, 0, 0 }
+
+@18={ ; Piano
+;       TL FB
+        25, 0,
+; AR DR SL RR KL MT AM VB EG KR WF
+  15, 2, 2, 1, 2, 3, 0, 0, 0, 1, 0,
+  13, 4, 2, 3, 0, 1, 0, 0, 0, 0, 0 }
+
+@19={ ; Flute
+;       TL FB
+        14, 7,
+; AR DR SL RR KL MT AM VB EG KR WF
+   8,13, 7, 0, 0, 1, 0, 0, 0, 1, 0,
+   6, 4, 2, 7, 0, 1, 0, 1, 1, 0, 0 }
+
+@20={ ; Clarinet
+;       TL FB
+        30, 6,
+; AR DR SL RR KL MT AM VB EG KR WF
+  14, 1, 0, 1, 0, 2, 0, 0, 1, 1, 0,
+   7, 6, 2, 8, 0, 1, 0, 0, 1, 0, 0 }
+
+@21={ ; Oboe
+;       TL FB
+        22, 5,
+; AR DR SL RR KL MT AM VB EG KR WF
+  14, 0, 0, 0, 0, 1, 0, 0, 1, 1, 0,
+   7, 1, 1, 8, 0, 2, 0, 0, 1, 0, 0 }
+
+@22={ ; Trumpet
+;       TL FB
+        29, 7,
+; AR DR SL RR KL MT AM VB EG KR WF
+   8, 2, 1, 1, 0, 1, 0, 0, 1, 0, 0,
+   8, 1, 0, 7, 0, 1, 0, 1, 1, 0, 0 }
+
+@23={ ; Organ
+;       TL FB
+        45, 3,
+; AR DR SL RR KL MT AM VB EG KR WF
+  11, 0, 0, 0, 0, 3, 0, 0, 1, 1, 0,
+   7, 0, 0, 7, 0, 1, 0, 0, 1, 0, 1 }
+
+@24={ ; Horn
+;       TL FB
+        27, 6,
+; AR DR SL RR KL MT AM VB EG KR WF
+   6, 4, 1, 0, 0, 1, 0, 1, 1, 0, 0,
+   6, 5, 1, 7, 0, 1, 0, 1, 1, 0, 0 }
+
+@25={ ; Synthesizer
+;       TL FB
+        11, 3,
+; AR DR SL RR KL MT AM VB EG KR WF
+   8, 5, 8, 1, 0, 1, 0, 1, 0, 0, 1,
+  15, 0, 0, 7, 0, 1, 0, 1, 1, 0, 1 }
+
+@26={ ; Harpsicode
+;       TL FB
+        3, 1,
+; AR DR SL RR KL MT AM VB EG KR WF
+  14,10, 1, 0, 2, 3, 0, 0, 1, 1, 0,
+  14,15, 0, 4, 0, 1, 0, 0, 0, 0, 1 }
+
+@27={ ; Vibraphone
+;       TL FB
+        32, 7,
+; AR DR SL RR KL MT AM VB EG KR WF
+  15,14, 2, 2, 0, 7, 0, 0, 0, 1, 0,
+  15, 7, 2, 2, 0, 1, 1, 1, 0, 0, 0 }
+
+@28={ ; Synthesizer Bass
+;       TL FB
+        12, 5,
+; AR DR SL RR KL MT AM VB EG KR WF
+  13, 2, 4, 0, 0, 1, 0, 1, 1, 0, 0,
+  15, 5, 4, 2, 0, 0, 0, 1, 0, 1, 0 }
+
+@29={ ; Acoustic Bass
+;       TL FB
+        22, 3,
+; AR DR SL RR KL MT AM VB EG KR WF
+  14, 4, 0, 3, 1, 1, 0, 0, 0, 0, 0,
+   9, 0, 0, 2, 0, 1, 0, 0, 0, 0, 0 }
+
+@30={ ; Electric Guitar
+;       TL FB
+        9, 3,
+; AR DR SL RR KL MT AM VB EG KR WF
+  15, 1,12, 0, 2, 1, 0, 1, 0, 0, 0,
+  14, 4, 1, 3, 0, 1, 0, 1, 0, 0, 0 }
+
+#tempo 120
 
 9 v15 l2
 
