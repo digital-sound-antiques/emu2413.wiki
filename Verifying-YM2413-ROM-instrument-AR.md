@@ -26,13 +26,13 @@ It is possible to verify whether the carrier attack rate (AR) is 15 or not.
 # Is modulator AR 15?
 It is possible to verify whether the modulator attack rate (AR) is 15 or not.
 - First, select user-defined voice and set its modulator AR to 0.
-- Key-on, then switch to the ROM instrument to be investegated without key-off.
+- Key-on (at low enough freq to disable rate key-scale), then switch to the ROM instrument to be investegated without key-off.
 - If the target's modulator AR is 15, the modulator envelope state will change decay phase immediately with the current attenuation level (-48db). Thus, there is no FM sound. i.e. pure sine (or half-sine, depends on WF=1 or not) wave will be produced. Otherwise, attack phase will start normally and FM sound will be produced.
 
 ## Result
 |No.|Name|MOD AR=15?|
 |-|-|-|
-|1|Violin|YES|
+|1|Violin|NO|
 |2|Guitar|YES|
 |3|Piano|YES|
 |4|Flute|NO|
