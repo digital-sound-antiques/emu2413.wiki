@@ -1,7 +1,7 @@
 # Is carrier attack rate 15?
 It is possible to verify whether the carrier attack rate (AR) is 15 or not.
 - First, select user-defined voice and set its carrier AR to 0.
-- Key-on, then switch to the ROM instrument to be investegated without key-off.
+- Key-on (at low enough freq to disable rate key-scale), then switch to the ROM instrument to be investegated without key-off.
 - If the target's AR is 15, the envelope state will change decay phase immediately with the current attenuation level (-48db). Thus, the envelope sound will not be produced. Otherwise, attack phase will start and we can see the normal envelope output.
 
 ## Result 
