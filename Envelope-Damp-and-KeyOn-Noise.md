@@ -33,7 +33,7 @@ Ideally the two notes shape similar waveform. But in real, only the second note 
 
 ![](./images/damp/damp2-1-zoom.png)
 
-The next is a wavefome between the end of the first note and the begining of the second note. 
+The next is the zoomed wave between the end of the first note and the begining of the second note. 
 
 ![](./images/damp/damp2-2-zoom.png)
 
