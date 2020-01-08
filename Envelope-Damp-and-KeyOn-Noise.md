@@ -61,4 +61,5 @@ These observations are consistent with the model where the DP is not synchronize
 
 # Conclusion
 Since the author thinks the DP is a feature for reducing key-on noise, it is very strange that the DP behaves like such manner. The author personally thinks it is a bug, however, considering the click noise is not so remarkable at lower frequency, it may be a intended specification to simplify the implementation.
+
 Note that emu2413 <= 1.2.4 does not still emulate this behavior.
