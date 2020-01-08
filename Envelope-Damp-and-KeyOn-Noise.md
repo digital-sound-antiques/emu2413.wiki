@@ -1,10 +1,11 @@
 # About Envelope Damp
-Unlike OPM/OPN families, YM2413's envelope has the damping phase before the attack is started. The following image is from the YM2413 application manual which describe the `DP` occured after key-on. DP gentely damps the previous note to make the next attack smoothly without noise.
+Unlike OPM/OPN families, YM2413's envelope has the Damping phase before the attack phase is started. The following image is from the YM2413 application manual which describes the `DP` occured after key-on. In the DP phase, the envelope is gently damped to make the attack of next note smoothly without noise.
 
 ![](../images/damp/envelope.png)
 
-The only thing the application manual says is that DP is 10ms. There is no more details about DP in the manual. The author measured the length of DP. The rate is similar to the RR=12 and is affected with key scale rate.
+The only thing the application manual says is that the DP is 10ms. There is no more details about DP in the manual. 
 
+The author measured the length of DP. The rate is similar to the RR=12 and is affected with key scale rate.
 The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
 
 ![](../images/damp/damp.png)
