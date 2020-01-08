@@ -29,7 +29,7 @@ where the following voice parameter is used.
 
 
 
-Ideally the two notes shape similar waveform. But in real, only the second note contains the click noise. The following is the zoomed waveform at the begining of the first note. There is no strange points.
+Ideally the two notes shape similar waveform. But in real, only the second note contains the noise at start. The following is the zoomed waveform at the begining of the first note. There is no strange points.
 
 ![](./images/damp/damp2-1-zoom.png)
 
@@ -37,10 +37,10 @@ The next is the zoomed wave between the end of the first note and the begining o
 
 ![](./images/damp/damp2-2-zoom.png)
 
-A sine like wave block exists at the start of attack phase. This can be heard as a click (a bit beepy) noise.
+A sine like wave block exists at the start of attack phase. This can be heard as a clicky/beepy noise.
 
-The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
-To remove click noise, we need to enough attenuate the output level of modulator in advance before **key-off** of the first note.  
+The noise cannot be eliminated even if we wait enough long time between the first and second notes.
+To remove the noise, we need to enough attenuate the output level of modulator in advance before **key-off** of the first note.  
 
 #  Expected Model
 The author think the carrier and the modulator envelopes are not synchronized with respect to the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes (Unlike envelope, it seems that the carrier phase is set to zero when the modulator DP is end).
@@ -49,18 +49,18 @@ The following picture depicts the case that the modulator envelope is sustainabl
 
 ![](./images/damp/model.png)
 
-If a more higher SL value, for example, SL=8 is set, the modulator DP will complete faster. Thus the begining of the second note is changed like following. The click noise is remarkably reduced.
+If a more higher SL value, for example, SL=8 is set, the modulator DP will complete faster. Thus the begining of the second note is changed like following. The noise is remarkably reduced.
 
 ![](./images/damp/damp-sl8.png)
 
-By setting SL=10, the click noise is gone from the second note.
+By setting SL=10, the noise is gone from the second note.
 
 ![](./images/damp/damp-sl10.png)
 
 These observations are consistent with the model where the DP is not synchronized between the carrier and the modulator.
 
 # Conclusion
-Although the click noise is not so remarkable at lower frequency, considering DP is a feature for reducing key-on noise, it is very strange that DP follows such a rough calculation. The author personally reckons it is a bug-like behavior but it may be a intended specification to simplify the implementation.
+Although the noise is not so remarkable at lower frequency, considering DP is a feature for reducing key-on noise, it is very strange that DP follows such a rough calculation. The author personally reckons it is a bug-like behavior but it may be a intended specification to simplify the implementation.
 
 Anyway, there are a lot of musics which implcitly (mosts are not intentionally) use this noise and realize clicky sounds. Emulators should emulate this DP behavior for accuracy.
 
