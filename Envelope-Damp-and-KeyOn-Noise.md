@@ -14,7 +14,7 @@ The following screenshot is an example wave of the actual damp phase, recorded f
 Since the waveform is changing from the modulated wave to the sine wave during the DP, it is considered that DP exists on not only the carrier but also the modulator.
 
 # Click Noise Problem
-Although the DP is considered as a feature to reduce the key-on noise, a strange noise can often be found on the actual YM2413 playback. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413 chip.
+Although the DP is considered as a feature to reduce the key-on noise, a strange noise can often be found on the actual YM2413 playback around DP. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413 chip.
 
 ![](./images/damp/damp2.png)
 
