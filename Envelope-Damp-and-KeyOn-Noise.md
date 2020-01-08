@@ -37,7 +37,7 @@ The next is the zoomed wave between the end of the first note and the begining o
 
 ![](./images/damp/damp2-2-zoom.png)
 
-A sine like wave block exists at the start of attack phase. This can be heard as a click noise.
+A sine like wave block exists at the start of attack phase. This can be heard as a click (a bit beepy) noise.
 
 The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
 To remove click noise, we need to enough attenuate the output level of modulator in advance before **key-off** of the first note.  
