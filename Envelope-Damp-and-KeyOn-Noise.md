@@ -45,7 +45,7 @@ To remove click noise, we need to enough attenuate the output level of modulator
 #  Expected Reason
 The author think the carrier and the modulator envelopes are not synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes (Unlike envelope, it seems that the carrier phase is set to zero when the modulator DP is end).
 
-The following picture depicts a case if the modulator's SL is 0. The modulator DP remains after the carrier DP finishes.
+The following picture depicts the case that the modulator SL is 0. The modulator DP remains after the carrier DP finishes.
 
 ![](./images/damp/model.png)
 
