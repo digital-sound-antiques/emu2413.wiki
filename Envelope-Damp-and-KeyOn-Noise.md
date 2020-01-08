@@ -3,7 +3,7 @@ Unlike OPM/OPN families, YM2413's envelope has the Damping phase after every key
 
 ![](./images/damp/envelope.png)
 
-The only thing the application manual says is that the DP is 10ms. There is no more details about DP in the manual. 
+The only thing the manual says is that the DP is 10ms. There is no more details about DP in it. 
 
 # Observation
 The author measured the length of DP. The rate equals to the RR=12 and is affected with key scale rate.
