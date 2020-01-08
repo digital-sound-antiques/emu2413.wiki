@@ -1,0 +1,52 @@
+# About Envelope Damping
+Unlike OPM/OPN families, YM2413's envelope has the damping phase before the attack is started. The following image is from the YM2413 application manual which describe the `DP` occured after key-on. DP gentely damps the previous note to make the next attack smoothly without noise.
+
+![](../images/damp/envelope.png)
+
+The only thing the application manual says is that DP is 10ms. There is no more details about DP in the manual. The author measured the length of DP. The rate is similar to the RR=12 and is affected with key scale rate.
+
+The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
+
+![](../images/damp/damp.png)
+
+Since the waveform is changing from the modulated wave to the sine wave during the DP, it is considered that DP exists on not only the carrier but also the modulator.
+
+## Click Noise Problem
+Although the DP is considered as a feature to reduce the key-on noise, a strange noise can often be found on the actual YM2413 playback. The following screenshot shows the two same tone sequences at fnum=172 blk=6 and the following voice parameters, recorded from a real YM2413 chip.
+
+```
+; TL FB
+   0, 4,
+; AR DR SL RR KL MT AM VB EG KR WF
+  15, 0, 0, 0, 2, 1, 0, 1, 1, 0, 0, ; mod
+  15, 4, 6,12, 0, 5, 0, 1, 1, 0, 0  ; car
+```
+
+![](../images/damp/damp2.png)
+
+The first note is started normally but the second note is started with click noise. The following is the zoomed waveform at the begining of the first note. There is no strange points.
+
+![](../images/damp/damp2-1-zoom.png)
+
+The next is a wavefome between the end of the first note and the begining of the second note. 
+
+![](../images/damp/damp2-2-zoom.png)
+
+A sine like wave block exists at the start of attack phase. This can be heard as a click noise.
+
+The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
+
+# Reason
+The author think the carrier and the modulator are not fully synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
+
+The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begining of the second note is changed like following.
+
+![](../images/damp/damp-sl8.png)
+
+The click noise is gone from the second note, using SL=10.
+
+![](../images/damp/damp-sl10.png)
+
+# Impression
+The click noise is not so remarkable at lower frequency. The author cannot tell whether it's a intended specification or not. However, DP is considered as a feature for reducing key-on noise so it is very strange that the DP behaves like such manner.
+
