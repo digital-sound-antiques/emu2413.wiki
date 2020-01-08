@@ -39,7 +39,7 @@ The next is a wavefome between the end of the first note and the begining of the
 A sine like wave block exists at the start of attack phase. This can be heard as a click noise.
 
 The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
-To remove click noise, we need to enough attenuate the output level of modulator in advance before key-**off**.  
+To remove click noise, we need to enough attenuate the output level of modulator in advance before **key-off** of the first note.  
 
 ##  Expected Reason
 The author think the carrier and the modulator are not synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
