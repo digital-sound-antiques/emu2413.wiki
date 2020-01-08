@@ -5,6 +5,7 @@ Unlike OPM/OPN families, YM2413's envelope has the Damping phase after every key
 
 The only thing the application manual says is that the DP is 10ms. There is no more details about DP in the manual. 
 
+# Observation
 The author measured the length of DP. The rate equals to the RR=12 and is affected with key scale rate.
 The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
 
@@ -12,7 +13,7 @@ The following screenshot is an example wave of the actual damp phase, recorded f
 
 Since the waveform is changing from the modulated wave to the sine wave during the DP, it is considered that DP exists on not only the carrier but also the modulator.
 
-## Click Noise Problem
+# Click Noise Problem
 Although the DP is considered as a feature to reduce the key-on noise, a strange noise can often be found on the actual YM2413 playback. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413 chip.
 
 ![](./images/damp/damp2.png)
@@ -41,7 +42,7 @@ A sine like wave block exists at the start of attack phase. This can be heard as
 The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
 To remove click noise, we need to enough attenuate the output level of modulator in advance before **key-off** of the first note.  
 
-##  Expected Reason
+#  Expected Reason
 The author think the carrier and the modulator are not synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
 
 The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begining of the second note is changed like following.
