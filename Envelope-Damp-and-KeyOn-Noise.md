@@ -49,7 +49,7 @@ The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begi
 
 ![](./images/damp/damp-sl8.png)
 
-The click noise is gone from the second note, using SL=10.
+The click noise is gone from the second note by using SL=10.
 
 ![](./images/damp/damp-sl10.png)
 
