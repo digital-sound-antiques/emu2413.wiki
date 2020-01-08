@@ -41,7 +41,7 @@ A sine like wave block exists at the start of attack phase. This can be heard as
 The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
 
 ##  Expected Reason
-The author think the carrier and the modulator are not fully synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
+The author think the carrier and the modulator are not synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
 
 The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begining of the second note is changed like following.
 
