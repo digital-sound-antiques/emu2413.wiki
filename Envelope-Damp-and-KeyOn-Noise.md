@@ -60,6 +60,6 @@ By setting SL=10, the click noise is gone from the second note.
 These observations are consistent with the model where the DP is not synchronized between the carrier and the modulator.
 
 # Conclusion
-Considering the DP is a feature for reducing key-on noise, it is very strange that the DP behaves like such manner. Howver, the click noise is not so remarkable at lower frequency. The author cannot tell whether it's a intended specification or not.
+Considering the DP is a feature for reducing key-on noise, it is very strange that the DP behaves like such manner. Howver, the click noise is not so remarkable at lower frequency. The author feels its a bug-like behavior but cannot tell whether it's a intended specification or not.
 
 Note that emu2413 <= 1.2.4 does not still emulate this behavior.
