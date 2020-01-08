@@ -49,7 +49,7 @@ The following picture depicts the case that the modulator envelope is sustainabl
 
 ![](./images/damp/model.png)
 
-If a more higher SL value, for example, SL=8 is set, the begining of the second note is changed like following. The click noise is remarkably reduced.
+If a more higher SL value, for example, SL=8 is set, the modulator DP will complete faster. Thus the begining of the second note is changed like following. The click noise is remarkably reduced.
 
 ![](./images/damp/damp-sl8.png)
 
