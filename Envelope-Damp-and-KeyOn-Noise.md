@@ -5,7 +5,7 @@ Unlike OPM/OPN families, YM2413's envelope has the Damping phase before the atta
 
 The only thing the application manual says is that the DP is 10ms. There is no more details about DP in the manual. 
 
-The author measured the length of DP. The rate is similar to the RR=12 and is affected with key scale rate.
+The author measured the length of DP. The rate equals to the RR=12 and is affected with key scale rate.
 The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
 
 ![](../images/damp/damp.png)
