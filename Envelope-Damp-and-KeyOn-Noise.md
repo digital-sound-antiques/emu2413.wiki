@@ -60,7 +60,7 @@ By setting SL=10, the click noise is gone from the second note.
 These observations are consistent with the model where the DP is not synchronized between the carrier and the modulator.
 
 # Conclusion
-Although the click noise is not so remarkable at lower frequency, considering DP is a feature for reducing key-on noise, it is very strange that DP behaves like such a rough manner. The author personally thinks it is a bug-like behavior but it may be a intended specification to simplify the implementation.
+Although the click noise is not so remarkable at lower frequency, considering DP is a feature for reducing key-on noise, it is very strange that DP follows such a rough calculation. The author personally thinks it is a bug-like behavior but it may be a intended specification to simplify the implementation.
 
 Anyway, there are a lot of musics which implcitly (mosts are not intentionally) use this noise and realize clicky sounds. Emulators should emulate this DP behavior for accuracy.
 
