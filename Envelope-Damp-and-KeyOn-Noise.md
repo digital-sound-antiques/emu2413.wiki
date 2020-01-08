@@ -62,4 +62,6 @@ These observations are consistent with the model where the DP is not synchronize
 # Conclusion
 Although the click noise is not so remarkable at lower frequency, considering the DP is a feature for reducing key-on noise, it is very strange that the DP behaves like such manner. The author personally thinks it is a bug-like behavior but it may be a intended specification to simplify the implementation.
 
+Anyway there are a lot of musics which realize clicky attack sound by utilizing this behavior. So emulators should emulate it for accuracy.
+
 Note that emu2413 <= 1.2.4 does not still emulate this behavior.
