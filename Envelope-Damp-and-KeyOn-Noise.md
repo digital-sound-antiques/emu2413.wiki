@@ -24,7 +24,7 @@ where the following voice parameter is used.
    0, 4,
 ; AR DR SL RR KL MT AM VB EG KR WF
   15, 0, 0, 0, 2, 1, 0, 1, 1, 0, 0, ; mod
-  15, 4, 6,12, 0, 5, 0, 1, 1, 0, 0  ; car
+  15, 4, 6, 7, 0, 5, 0, 1, 1, 0, 0  ; car
 ```
 
 
