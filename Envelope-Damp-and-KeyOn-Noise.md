@@ -40,7 +40,7 @@ A sine like wave block exists at the start of attack phase. This can be heard as
 
 The click noise cannot be eliminated even if we wait enough long time between the first and second notes.
 
-# Reason
+##  Expected Reason
 The author think the carrier and the modulator are not fully synchronized with the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes. Further, it seems that the carrier phase is set to zero when the modulator DP is end.
 
 The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begining of the second note is changed like following.
@@ -50,6 +50,8 @@ The previous example is set the modulator SL=0 to zero. If SL=8 is set, the begi
 The click noise is gone from the second note, using SL=10.
 
 ![](./images/damp/damp-sl10.png)
+
+These observations are consistent with the model where the DP is not synchronized between the carrier and the modulator.
 
 # Conclusion
 DP is considered as a feature for reducing key-on noise so it is very strange that the DP behaves like such manner. Howver, the click noise is not so remarkable at lower frequency. The author cannot tell whether it's a intended specification or not.
