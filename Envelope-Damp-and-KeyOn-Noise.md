@@ -29,7 +29,7 @@ where the following voice parameter is used.
 
 
 
-Ideally the two notes shape the same waveform. But in real, the first note is started normally and the second note is started with click noise. The following is the zoomed waveform at the begining of the first note. There is no strange points.
+Ideally the two notes shape similar waveform. But in real, only the second note contains the click noise. The following is the zoomed waveform at the begining of the first note. There is no strange points.
 
 ![](./images/damp/damp2-1-zoom.png)
 
