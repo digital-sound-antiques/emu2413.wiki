@@ -46,7 +46,7 @@ To remove the noise, we need to enough attenuate the output level of modulator i
 #  Expected Model
 The author thinks that the carrier and the modulator envelopes are not synchronized with respect to the end of DP phase. In the previous example, the DP on the carrier ends earlier and the attack phase is started before the modulator DP finishes (Note: unlike envelope, it seems that the carrier's phase generator is reset to zero when the modulator DP is end).
 
-The following picture depicts the case that the modulator envelope is sustainable and its SL is 0. The modulator DP remains after the carrier DP finishes.
+The following picture depicts the case that the modulator envelope is sustainable and its SL is 0. The modulator DP remains after the carrier's attack starts.
 
 ![](./images/damp/model.png)
 
