@@ -1,9 +1,10 @@
 This document describes a small trick to use YM2413's FM channel as D/A converter (DAC). This trick may not be limited to YM2413, however the author have not confirmed on other YM families.
 
-- [:sound: Audio Sample](https://soundcloud.com/user-822589629-417486145/ym2413-fm-channel-dac-streaming)
+- [:sound: Sample (PCM only)](https://soundcloud.com/user-822589629-417486145/ym2413-fm-channel-dac-streaming)
+- [:sound: Sample (FM+PCM)](https://soundcloud.com/user-822589629-417486145/replay-virtua-racing-delux-2413x)
 
 ### Note
-- This approach is different from [DAC in test mode](https://github.com/digital-sound-antiques/emu2413/wiki/DAC-in-test-mode).
+- This approach is different from [DAC in test mode](https://github.com/digital-sound-antiques/emu2413/wiki/DAC-in-test-mode). This apporach can perform FM and PCM simaltaneously.
 - If you would like to get VGM files for test DAC, [vgm-conv](https://github.com/digital-sound-antiques/vgm-conv) is useful.
 
 # Basic idea
