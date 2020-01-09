@@ -6,7 +6,8 @@ Unlike OPM/OPN families, YM2413's envelope has the damping phase after every key
 The only thing the manual says is that DP is 10ms. There is no more details about DP in it. 
 
 # Observation
-The author measured the length of DP. The rate equals to the RR=12 and is affected with key scaling offset.
+The author measured the length of DP. The DP rate equals to DR=12 and is affected with key scaling offset. Even if RR>12 is set, the rate will be set to 12 during DP.
+
 The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
 
 ![](./images/damp/damp.png)
