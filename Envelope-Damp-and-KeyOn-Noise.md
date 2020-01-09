@@ -8,14 +8,14 @@ The only thing the manual says is that DP is 10ms. There is no more details abou
 # Observation
 The author measured the length of DP. The envelope rate in DP equals to DR=12 and is affected with key scaling offset. Even if RR>12 is set, the rate will be set to 12 during DP.
 
-The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413 chip.
+The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413B chip.
 
 ![](./images/damp/damp.png)
 
 Since the waveform is changing from the modulated wave to the sine wave during DP, it is considered that DP exists on not only the carrier but also the modulator.
 
 # Click Noise Problem
-Some strange noise can often be found on the actual YM2413 playback around DP. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413 chip.
+Some strange noise can often be found on the actual YM2413 playback around DP. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413B chip.
 
 ![](./images/damp/damp2.png)
 
