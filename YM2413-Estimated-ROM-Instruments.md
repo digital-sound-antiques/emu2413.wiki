@@ -1,4 +1,4 @@
-- These instruments have mainly been estimated by human eye and ear, with utilizing 192KHz/24bit audio recording from YM2413 real chip output. No oscilloscope is used.
+- These instruments have mainly been estimated by human eye and ear, with utilizing 192KHz/24bit audio recording from a YM2413B real chip. No oscilloscope is used.
 
 # In HEX format
 ```
