@@ -1,7 +1,7 @@
 These instruments have mainly been estimated by human eye and ear, with utilizing 192KHz/24bit audio recording from a YM2413B real chip. No oscilloscope is used.
 
 - Observed with 1.79MHz input clock instead of standard 3.58MHz.
-- Confirmed no remarkable noise by interleaving actual and fake parameters at 1000Hz (Thus the author feels confident with TL value).
+- Confirmed no remarkable noise by interleaving actual and fake parameters at 1000Hz (The author feels confident with TL value).
 
 - [🔉 Audio Sample](https://soundcloud.com/user-822589629-417486145/comparing-ym2413-original-and-guessed)
 
