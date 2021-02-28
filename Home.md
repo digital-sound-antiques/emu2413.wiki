@@ -3,7 +3,8 @@
 
 # YM2413 Analysis
 ## ROM instruments
-- [Estimated ROM instruments](https://github.com/digital-sound-antiques/emu2413/wiki/YM2413-Estimated-ROM-Instruments)
+- [YM2413 estimated ROM instruments](https://github.com/digital-sound-antiques/emu2413/wiki/YM2413-Estimated-ROM-Instruments)
+- [YMF281 estimated ROM instruments](https://github.com/digital-sound-antiques/emu2413/wiki/YMF281-Estimated-ROM-Instruments)
 - [ROM instrument number map](https://github.com/digital-sound-antiques/emu2413/wiki/ROM-instrument-number-map)
 ## Envelope Generator
 - [Envelope Damp and KeyOn Noise](https://github.com/digital-sound-antiques/emu2413/wiki/Envelope-Damp-and-KeyOn-Noise)
