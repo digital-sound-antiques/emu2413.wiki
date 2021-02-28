@@ -35,14 +35,14 @@
   15,15,15,15, 0, 1, 0, 0, 0, 1, 0,
    0,15,15,15, 0, 1, 0, 0, 0, 1, 0 }
 
-@16={ ; @1 Electric Strings (from Chabin)
+@16={ ; @1 Electric Strings
 ;       TL FB
         26, 7,
 ; AR DR SL RR KL MT AM VB EG KR WF
   15, 0, 0, 0, 0, 2, 0, 1, 1, 0, 0,
    6,15, 1, 6, 0, 1, 0, 0, 1, 0, 0 }
 
-@17={ ; @2 Bow wow (from PortaFM)
+@17={ ; @2 Bow Wow
 ;       TL FB
          5, 0,
 ; AR DR SL RR KL MT AM VB EG KR WF
@@ -56,7 +56,7 @@
   15, 2, 2, 1, 2, 3, 0, 0, 0, 1, 0,
   12, 3, 2, 3, 0, 1, 0, 0, 0, 0, 0 }
 
-@19={ ; @4 Organ (from PortaFM)
+@19={ ; @4 Organ
 ;       TL FB
         11, 7,
 ; AR DR SL RR KL MT AM VB EG KR WF
@@ -70,7 +70,7 @@
   14, 1, 0, 1, 0, 2, 0, 0, 1, 1, 0,
    7, 6, 2, 8, 0, 1, 0, 0, 1, 0, 0 }
 
-@21={ ; @6 Saxophone (from PortaFM)
+@21={ ; @6 Saxophone
 ;       TL FB
          2, 6,
 ; AR DR SL RR KL MT AM VB EG KR WF
@@ -84,28 +84,28 @@
    8, 4, 1, 1, 0, 1, 0, 0, 1, 0, 0,
    8, 1, 0, 7, 0, 1, 0, 1, 1, 0, 0 }
 
-@23={ ; @8 Street Organ (from Chabin)
+@23={ ; @8 Street Organ
 ;       TL FB
          9, 1,
 ; AR DR SL RR KL MT AM VB EG KR WF
    6, 6, 4, 0, 3, 7, 0, 0, 1, 1, 0,
    6, 4, 2, 8, 0, 2, 0, 0, 1, 1, 0 }
 
-@24={ ; @9 Synth Brass (based on Chabin, TL fixed)
+@24={ ; @9 Synth Brass
 ;       TL FB
          7, 3,
 ; AR DR SL RR KL MT AM VB EG KR WF
   10, 5, 5, 1, 0, 1, 0, 1, 0, 0, 0,
    7, 1, 0, 7, 0, 1, 0, 1, 1, 0, 0 }
 
-@25={ ; @10 Electric Piano  (based on Chabin, DR/RR fixed)
+@25={ ; @10 Electric Piano
 ;       TL FB
         30, 7,
 ; AR DR SL RR KL MT AM VB EG KR WF
   15, 3,15, 6, 1, 6, 0, 0, 0, 0, 0,
   15, 3, 1, 3, 0, 1, 0, 0, 0, 0, 0 }
 
-@26={ ; @11 Bass (based on Chabin, EG fixed)
+@26={ ; @11 Bass
 ;       TL FB
         24, 6,
 ; AR DR SL RR KL MT AM VB EG KR WF
@@ -119,21 +119,21 @@
   15, 8, 2, 2, 0, 7, 0, 0, 0, 1, 0,
   15, 8, 1, 2, 0, 1, 1, 1, 0, 0, 0 }
 
-@28={ ; @13 Chimes (from PortaFM)
+@28={ ; @13 Chimes
 ;       TL FB
          0, 0,
 ; AR DR SL RR KL MT AM VB EG KR WF
   15,15, 7, 7, 0, 5, 0, 0, 1, 1, 0,
   15, 3,15, 5, 0, 4, 0, 1, 1, 0, 0 }
 
-@29={ ; @14 Tom Tom II (from PortaFM)
+@29={ ; @14 Tom Tom II
 ;       TL FB
          0, 7,
 ; AR DR SL RR KL MT AM VB EG KR WF
   13,13,15,15, 0, 1, 0, 0, 0, 1, 0,
   15, 3,15,11, 0, 1, 0, 0, 1, 1, 0 }
 
-@30={ ; @15 Noise (based on PortaFM, AR fixed)
+@30={ ; @15 Noise
 ;       TL FB
          0, 7,
 ; AR DR SL RR KL MT AM VB EG KR WF
