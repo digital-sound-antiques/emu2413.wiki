@@ -1,4 +1,4 @@
-- The most parameters are based on [Chabin](https://twitter.com/ymf281)'s ROM pathes and [plgDavid's YMF281 ROM patches](https://github.com/plgDavid/misc/wiki/Copyright-free-OPLL(x)-ROM-patches).
+- The most parameters are based on [Chabin](https://twitter.com/ymf281)'s guessed ROM pathes and [plgDavid's YMF281 ROM patches](https://github.com/plgDavid/misc/wiki/Copyright-free-OPLL(x)-ROM-patches).
 - All instruments have been roughly verified by human eye and ear, with utilizing 192KHz/24bit audio recording from a real YMF281 chip. No oscilloscope is used.
 
 # In HEX format
