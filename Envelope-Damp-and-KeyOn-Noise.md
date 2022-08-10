@@ -12,7 +12,7 @@ The following screenshot is an example wave of the actual damp phase, recorded f
 
 ![](./images/damp/damp.png)
 
-Note that the waveform changes to a sine during the DP phase. This means that DP is present on the modulator side as well as on the carrier.
+Note that the waveform changes to the sine form during the DP. This means that the modulator is muted - i.e. The DP is present on the modulator side as well as on the carrier.
 
 # Click Noise Problem
 Some strange noise can often be found on the actual YM2413 playback around DP. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413B chip.
