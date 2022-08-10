@@ -1,18 +1,18 @@
 # About Envelope Damp
-Unlike OPM/OPN families, YM2413's envelope has the damping phase after every key-on before the attack. The following image is from the YM2413 application manual which describes the `DP` occured after key-on. In DP, the envelope output is quickly damped. It makes the start of the next note smoothly without noise.
+Unlike OPM/OPN families, YM2413's envelope has the damping phase after every key-on before the attack. The following image is from the YM2413 application manual that describes the DP phase occured after key-on. In the DP phase, the envelope output is quickly damped. This prevents the release of the previous note from being merged with the attack of the next note.
 
 ![](./images/damp/envelope.png)
 
-The only thing the manual says is that DP is 10ms. There is no more details about DP in it. 
+The only thing the manual says is that the rate of DP is about 10ms from 0 to -48dB. There is no more details about DP in it. 
 
 # Observation
-The author measured the length of DP. The envelope rate in DP equals to DR=12 and is affected with key scaling offset. Even if RR>12 is set, the rate will be set to 12 during DP.
+The author measured the length of DP. The envelope rate in the DP phase equals to DR=12 and is affected with key scaling offset. Even if RR!=12 is set, the rate will be set to 12 during the DP phase.
 
 The following screenshot is an example wave of the actual damp phase, recorded from a real YM2413B chip.
 
 ![](./images/damp/damp.png)
 
-Since the waveform is changing from the modulated wave to the sine wave during DP, it is considered that DP exists on not only the carrier but also the modulator.
+Note that the waveform changes to a sine during the DP phase. This means that DP is present on the modulator side as well as on the carrier.
 
 # Click Noise Problem
 Some strange noise can often be found on the actual YM2413 playback around DP. The following screenshot shows the two notes sequentially key-on at fnum=172 and blk=6, recorded from a real YM2413B chip.
@@ -61,6 +61,6 @@ By setting SL=10, the noise is gone from the second note.
 These observations are consistent with the model where the DP is not synchronized between the carrier and the modulator.
 
 # Conclusion
-Although the noise is not so remarkable at lower frequency, considering DP is a feature for reducing key-on noise, it is very strange that the actual DP implementation follows such a rough calculation. The author personally reckons it is a bug-like behavior but it may be an intended specification to simplify the implementation.
+Although the noise is not so remarkable at lower frequency, considering DP should reduce key-on noise, it is very strange that the actual DP implementation follows such a rough calculation. The author personally reckons it is a bug-like behavior but it may be an intended specification to simplify the implementation.
 
-Anyway, there are a lot of musics which implcitly (mosts are not intentionally) use this noise and realize clicky sounds. Emulators should emulate this DP behavior for accuracy.
+Anyway, there are a lot of musics that implcitly (mosts are not intentionally) use this noise and realize clicky sounds. Emulators should emulate this DP behavior for accuracy.
